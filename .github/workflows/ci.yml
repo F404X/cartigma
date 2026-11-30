@@ -1,8 +1,7 @@
 name: Cartigma checks
 
 on:
-  push:
-    branches: [main]
+  # Push to main is already tested by pages.yml before deploy.
   pull_request:
 
 permissions:
