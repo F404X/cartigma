@@ -70,6 +70,7 @@
   color-scheme:light;
   --on-accent:#fff;
   --danger:#a6283d;
+  --logo-node:#7A5C00;
   --pin-outline:var(--text);
 }
 /* Shared application surfaces. */

@@ -141,6 +141,7 @@ button,input,select,textarea{font-family:var(--font)}
 .about-credits{font-size:13px;margin:14px 0}
 .about-credits dt{font-weight:600;margin-top:8px}
 .about-credits dd{margin:2px 0;color:var(--muted)}
+.f404x-logo{width:1.25em;height:1.25em;vertical-align:-.25em;margin-right:.4em}
 .github-link{display:inline-flex;padding:6px 10px;border:1px solid var(--border-strong);border-radius:3px;color:var(--accent);font-size:12px}
 .github-link:hover{border-color:var(--accent)}
 .toast{position:fixed;z-index:1400;bottom:30px;left:50%;transform:translateX(-50%);background:#323621;color:var(--accent);padding:9px 14px;border:1px solid var(--border-strong);font-size:12px;max-width:90vw;text-align:center}
